@@ -220,9 +220,10 @@ El historial se actualizará conforme se incorporen las siguientes versiones del
 
 Desarrollar una plataforma de comercio electrónico funcional que permita comercializar productos naturales para el cuidado de la piel, integrando herramientas tecnológicas para la administración de ventas, clientes, pagos e inventario.
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
 **Víctor Manuel Ortega Morales**
+**Brandon Luna Rodriguez**
 
 Proyecto académico de desarrollo de software y comercio electrónico.
 
